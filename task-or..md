@@ -6,10 +6,13 @@
 ### second: choose the operation!
 
 |operation| When do we use it?|
-------    | ----- |
-|+||
-|-||
-|* or ×||
-|/ or ÷||
----|---
-|=||
+|------   | ----- |
+|-|To subtract 2 numbers 2 numbers or more but it between the numbers to subtract.|
+|+|To add 2 numbers 2 numbers or more but it between the numbers to add.|
+|* or ×|To product 2 numbers or more but it between the numbers to product.|
+|/ or ÷|To divide 2 numbers2 numbers or more but it between the numbers to divide.|
+*** 
+#### NOTE!!
+1. Put the key (=) to see the result.
+2. If you add a zero as the second number to divide it will be an error!
+3. In division the negative result comes when you divide a small number by a bigger one.
