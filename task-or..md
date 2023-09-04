@@ -16,16 +16,15 @@ choose the operation!
 *** 
 #### NOTE!!
 1. Put the key (=) to see the result.
+2. If you add a zero as the second number to divide it will be an error!
+3. In division the negative result comes when you divide a small number by a bigger one.
 
 ##### Tutorial video:
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=x-2HjO4iGXI">
-<img src="https://img.youtube.com/vi/v=x-2HjO4iGXI/0.jpg"
+<img src="https://img.youtube.com/vi/x-2HjO4iGXI/0.jpg"
 style="width:100%;">
 </a>
 </div>
 
-
-2. If you add a zero as the second number to divide it will be an error!
-3. In division the negative result comes when you divide a small number by a bigger one.
