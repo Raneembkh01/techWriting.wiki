@@ -10,4 +10,5 @@ B.the second part(numbers): It consists of integers only
 
 C.the third part(result box): Shows operations and numbers set by the user
 
-![image](https://www.freepik.com/free-vector/sticker-design-with-calculator-isolated_16511906.htm#query=calcolatore&position=0&from_view=search&track=ais)
+![image](https://www.freepik.com/free-vector/sticker-design-with-calculator-isolated_16511906.htm#query=calco!)
+
