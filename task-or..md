@@ -1,9 +1,11 @@
 
 # How to use the simple calculator?
 
-## First: open the calculator by the key(AC).
+## First step:
+ open the calculator by the key(AC).
 
-### second: choose the operation!
+### second step: 
+choose the operation!
 
 |operation| When do we use it?|
 |------   | ----- |
