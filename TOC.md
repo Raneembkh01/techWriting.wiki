@@ -1,5 +1,2 @@
-# This is a table
-
-| amani | rahaf |
-|-----|-------|
+0
 
